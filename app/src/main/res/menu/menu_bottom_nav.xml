@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@id/homeFragment"
+        android:icon="@drawable/ic_tile_library"
+        android:title="@string/nav_home" />
+    <item
+        android:id="@id/marketplaceFragment"
+        android:icon="@drawable/ic_tile_market"
+        android:title="@string/nav_marketplace" />
+    <item
+        android:id="@id/costCalculatorFragment"
+        android:icon="@drawable/ic_tile_calculator"
+        android:title="@string/nav_calculator" />
+    <item
+        android:id="@id/favoritesFragment"
+        android:icon="@drawable/ic_tile_favorite"
+        android:title="@string/nav_favorites" />
+    <item
+        android:id="@id/settingsFragment"
+        android:icon="@drawable/ic_tile_settings"
+        android:title="@string/nav_settings" />
+</menu>

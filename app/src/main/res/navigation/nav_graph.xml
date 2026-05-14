@@ -1,0 +1,148 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/loginFragment">
+
+    <fragment
+        android:id="@+id/loginFragment"
+        android:name="com.example.hastashilpa.ui.auth.LoginFragment"
+        android:label="@string/title_login"
+        tools:layout="@layout/fragment_login">
+        <action
+            android:id="@+id/action_loginFragment_to_registerFragment"
+            app:destination="@id/registerFragment" />
+        <action
+            android:id="@+id/action_loginFragment_to_homeFragment"
+            app:destination="@id/homeFragment"
+            app:launchSingleTop="true"
+            app:popUpTo="@id/loginFragment"
+            app:popUpToInclusive="true" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/registerFragment"
+        android:name="com.example.hastashilpa.ui.auth.RegisterFragment"
+        android:label="@string/title_register"
+        tools:layout="@layout/fragment_register">
+        <action
+            android:id="@+id/action_registerFragment_to_homeFragment"
+            app:destination="@id/homeFragment"
+            app:launchSingleTop="true"
+            app:popUpTo="@id/loginFragment"
+            app:popUpToInclusive="true" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/homeFragment"
+        android:name="com.example.hastashilpa.ui.home.HomeFragment"
+        android:label="@string/title_home"
+        tools:layout="@layout/fragment_home">
+        <action
+            android:id="@+id/action_homeFragment_to_designLibraryFragment"
+            app:destination="@id/designLibraryFragment" />
+        <action
+            android:id="@+id/action_homeFragment_to_blueprintViewerFragment"
+            app:destination="@id/blueprintViewerFragment" />
+        <action
+            android:id="@+id/action_homeFragment_to_costCalculatorFragment"
+            app:destination="@id/costCalculatorFragment" />
+        <action
+            android:id="@+id/action_homeFragment_to_marketplaceFragment"
+            app:destination="@id/marketplaceFragment" />
+        <action
+            android:id="@+id/action_homeFragment_to_favoritesFragment"
+            app:destination="@id/favoritesFragment" />
+        <action
+            android:id="@+id/action_homeFragment_to_settingsFragment"
+            app:destination="@id/settingsFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/designLibraryFragment"
+        android:name="com.example.hastashilpa.ui.design.DesignLibraryFragment"
+        android:label="@string/title_design_library"
+        tools:layout="@layout/fragment_design_library">
+        <action
+            android:id="@+id/action_designLibraryFragment_to_blueprintViewerFragment"
+            app:destination="@id/blueprintViewerFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/blueprintViewerFragment"
+        android:name="com.example.hastashilpa.ui.blueprint.BlueprintViewerFragment"
+        android:label="@string/title_blueprint"
+        tools:layout="@layout/fragment_blueprint_viewer">
+        <argument
+            android:name="designId"
+            app:argType="string" />
+        <action
+            android:id="@+id/action_blueprintViewerFragment_to_costCalculatorFragment"
+            app:destination="@id/costCalculatorFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/costCalculatorFragment"
+        android:name="com.example.hastashilpa.ui.cost.CostCalculatorFragment"
+        android:label="@string/title_cost_calculator"
+        tools:layout="@layout/fragment_cost_calculator">
+        <argument
+            android:name="designId"
+            app:argType="string"
+            android:defaultValue="" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/marketplaceFragment"
+        android:name="com.example.hastashilpa.ui.marketplace.MarketplaceFragment"
+        android:label="@string/title_marketplace"
+        tools:layout="@layout/fragment_marketplace">
+        <action
+            android:id="@+id/action_marketplaceFragment_to_marketplaceAddFragment"
+            app:destination="@id/marketplaceAddFragment" />
+        <action
+            android:id="@+id/action_marketplaceFragment_to_marketplaceDetailFragment"
+            app:destination="@id/marketplaceDetailFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/marketplaceAddFragment"
+        android:name="com.example.hastashilpa.ui.marketplace.MarketplaceAddFragment"
+        android:label="@string/title_add_listing"
+        tools:layout="@layout/fragment_marketplace_add" />
+
+    <fragment
+        android:id="@+id/marketplaceDetailFragment"
+        android:name="com.example.hastashilpa.ui.marketplace.MarketplaceDetailFragment"
+        android:label="@string/title_listing_detail"
+        tools:layout="@layout/fragment_marketplace_detail">
+        <argument
+            android:name="designId"
+            app:argType="string" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/favoritesFragment"
+        android:name="com.example.hastashilpa.ui.favorites.FavoritesFragment"
+        android:label="@string/title_favorites"
+        tools:layout="@layout/fragment_favorites">
+        <action
+            android:id="@+id/action_favoritesFragment_to_blueprintViewerFragment"
+            app:destination="@id/blueprintViewerFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/settingsFragment"
+        android:name="com.example.hastashilpa.ui.settings.SettingsFragment"
+        android:label="@string/title_settings"
+        tools:layout="@layout/fragment_settings">
+        <action
+            android:id="@+id/action_settingsFragment_to_loginFragment"
+            app:destination="@id/loginFragment"
+            app:launchSingleTop="true"
+            app:popUpTo="@id/nav_graph"
+            app:popUpToInclusive="true" />
+    </fragment>
+
+</navigation>

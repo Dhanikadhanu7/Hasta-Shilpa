@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "198234568823",
+    "project_id": "hastashilpa-47d69",
+    "storage_bucket": "hastashilpa-47d69.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:198234568823:android:692672e23505d5276aae72",
+        "android_client_info": {
+          "package_name": "com.example.hastashilpa"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDDi3bSyRxpak_mXH8Z8u4zjSsMZWmoxww"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

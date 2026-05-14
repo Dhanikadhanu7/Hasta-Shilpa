@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Same names as values/colors.xml so layouts pick up dark tones automatically. -->
+    <color name="bg_primary">#2D2420</color>
+    <color name="bg_secondary">#3A322E</color>
+    <color name="text_primary">#F7EFE5</color>
+    <color name="text_secondary">#C9B8AE</color>
+    <color name="accent">#C9B8AE</color>
+    <color name="accent_soft">#D7C9C0</color>
+    <color name="surface_card">#4A403C</color>
+    <color name="divider_soft">#33F7EFE5</color>
+    <color name="shadow_soft">#26F7EFE5</color>
+    <color name="overlay_measurement">#884E342E</color>
+</resources>

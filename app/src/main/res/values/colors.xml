@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="bg_primary">#F5EFE6</color>
+    <color name="bg_secondary">#EADCCB</color>
+    <color name="text_primary">#5C3A21</color>
+    <color name="text_secondary">#9B7A60</color>
+    <color name="accent">#8B5E3C</color>
+    <color name="accent_soft">#C8A27C</color>
+    <color name="surface_card">#FFFFFF</color>
+    <color name="divider_soft">#33A1887F</color>
+    <color name="shadow_soft">#1A4E342E</color>
+    <color name="overlay_measurement">#664E342E</color>
+
+    <!-- Legacy -->
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+</resources>

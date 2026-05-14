@@ -1,0 +1,70 @@
+# Built application files
+*.apk
+*.aar
+*.ap_
+*.aab
+
+# Files for the ART/Dalvik VM
+*.dex
+
+# Java class files
+*.class
+
+# Generated files
+bin/
+gen/
+out/
+release/
+
+# Gradle
+.gradle/
+build/
+**/build/
+
+# Local configuration (SDK path, secrets — never commit)
+local.properties
+
+# Android Studio / IntelliJ
+*.iml
+.idea/
+.idea_modules/
+*.ipr
+*.iws
+.navigation/
+captures/
+
+# Keystore files (do not commit signing keys)
+*.jks
+*.keystore
+
+# External native build
+.externalNativeBuild/
+.cxx/
+
+# NDK
+obj/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Log files
+*.log
+
+# Lint
+lint/intermediates/
+lint/generated/
+lint/tmp/
+lint/reports/
+
+# Profiling
+*.hprof
+
+# Kotlin
+.kotlin/
+
+# Fastlane (if used)
+fastlane/report.xml
+fastlane/Preview.html
+fastlane/screenshots
+fastlane/test_output
