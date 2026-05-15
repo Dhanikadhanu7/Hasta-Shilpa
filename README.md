@@ -50,3 +50,37 @@ Ensure `local.properties` contains a valid `sdk.dir` (Android Studio generates t
 ---
 
 *This README documents the Hasta-Shilpa Android project. Update developer contact or license sections here as needed for your team.*
+
+## Screenshots
+
+### Splash Screen
+![Splash Screen](screenshots/splash_screen.png)
+
+### Login Screen
+![Login Screen](screenshots/login_screen.png)
+
+### Register Screen
+![Register Screen](screenshots/register_screen.png)
+
+### Home Screen
+![Home Screen](screenshots/home_screen.png)
+
+### Marketplace Screen
+![Marketplace Screen](screenshots/marketplace_screen.png)
+
+### Cost Calculator Screen
+![Cost Calculator Screen](screenshots/cost_calculator_screen.png)
+
+### Favorites Screen
+![Favorites Screen](screenshots/favorites_screen.png)
+
+### Settings Screen
+![Settings Screen](screenshots/setting_screen.png)
+
+## Documentation
+
+Project documents are available in the `docs/` folder:
+
+- Requirements Document
+- Flowchart
+- Architecture Diagram
