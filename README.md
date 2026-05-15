@@ -14,6 +14,21 @@
 - **Navigation** — Single-activity flow with bottom navigation and deep links between home, marketplace, calculator, favorites, and settings.
 - **Authentication** — Firebase Auth integration for sign-in and registration.
 
+---
+
+## Application Modules
+
+- Splash Screen
+- Login & Registration
+- Home Dashboard
+- Design Catalog
+- Marketplace Listings
+- Product Detail / Blueprint Viewer
+- Cost Calculator
+- Favorites Section
+- Settings Screen
+
+---
 ## Technologies used
 
 | Area | Technology |
@@ -48,8 +63,18 @@ For build instructions:
 Ensure `local.properties` contains a valid `sdk.dir` (Android Studio generates this automatically; it is not committed to version control).
 
 ---
+## Project Structure
 
-*This README documents the Hasta-Shilpa Android project. Update developer contact or license sections here as needed for your team.*
+HastaShilpa/
+ ├── app/
+ ├── docs/
+ ├── screenshots/
+ ├── gradle/
+ ├── README.md
+ ├── build.gradle.kts
+ └── settings.gradle.kts
+
+---
 
 ## Screenshots
 
@@ -84,3 +109,13 @@ Project documents are available in the `docs/` folder:
 - Requirements Document
 - Flowchart
 - Architecture Diagram
+
+Future Enhancements
+
+Kannada language support
+AI-based product recommendations
+Online marketplace integration
+Cloud synchronization
+Product ordering and booking system
+Enhanced artisan profile management
+Product sharing and social integration
